@@ -75,10 +75,10 @@ export const content: Record<Lang, LocalizedContent> = {
         "9/2019/2020 IT Essentials: PC Hardware and Software",
         "10/2019/2020 CCNA R&S: Introduction to Networks",
         "21/2020/2021 CCNAv7: Introduction to Networks",
-        "Cisco CCNA Routing and Switching",
-        "Kwalifikacja INF0.2",
-        "Kwalifikacja INF0.3",
-        "Certyfikat Autodesk Certified User (ACU)"
+        "Cisco CCNA Routing and Switching (2023)",
+        "Kwalifikacja INF0.2 (2022)",
+        "Kwalifikacja INF0.3 (2023)",
+        "Certyfikat Autodesk Certified User (ACU) (2023)"
       ],
     },
     repositories: {
@@ -116,10 +116,10 @@ export const content: Record<Lang, LocalizedContent> = {
         "9/2019/2020 IT Essentials: PC Hardware and Software",
         "10/2019/2020 CCNA R&S: Introduction to Networks",
         "21/2020/2021 CCNAv7: Introduction to Networks",
-        "Cisco CCNA Routing and Switching",
-        "Qualification INF0.2",
-        "Qualification INF0.3",
-        "Autodesk Certified User (ACU)"
+        "Cisco CCNA Routing and Switching (2023)",
+        "Qualification INF0.2 (2022)",
+        "Qualification INF0.3 (2023)",
+        "Autodesk Certified User (ACU) (2023)"
       ],
     },
     repositories: {
