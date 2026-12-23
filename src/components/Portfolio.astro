@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Typewriter from 'astro-typewriter';
 import MailIcon from './icons/MailIcon.astro';
 import GitHubIcon from './icons/GitHubIcon.astro';
+import LinkedInIcon from './icons/LinkedInIcon.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import { getContent } from '../i18n/ui';
 
@@ -45,16 +46,21 @@ const repos = await reposResponse.json();
           {t.about.text}
         </p>
 
-        <div class="flex gap-4 mt-4">
+        <div class="flex flex-wrap gap-3 mt-4">
           <a href={`mailto:${t.about.email}`}
              class="flex items-center gap-2 px-4 py-2 rounded-lg bg-lime-400 text-black font-semibold shadow-md hover:border-lime-400 hover:shadow-[0_0_15px_rgba(132,204,22,0.3)] dark:hover:shadow-[0_0_25px_rgba(132,204,22,0.6)] transition-colors transition-shadow duration-300">
-            <MailIcon class="w-5 h-5" />
+            <MailIcon class="w-5 h-5 shrink-0" />
             {t.about.emailButton}
           </a>
           <a href={t.about.githubUrl} target="_blank" rel="noopener noreferrer"
              class="flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-800 text-white font-semibold shadow-md hover:border-lime-400 hover:shadow-[0_0_15px_rgba(132,204,22,0.3)] dark:shadow-[0_0_15px_rgba(132,204,22,0.3)] dark:hover:shadow-[0_0_25px_rgba(132,204,22,0.6)] transition-colors transition-shadow duration-300">
-            <GitHubIcon class="w-5 h-5" />
+            <GitHubIcon class="w-5 h-5 shrink-0" />
             {t.about.githubButton}
+          </a>
+          <a href={t.about.linkedinUrl} target="_blank" rel="noopener noreferrer"
+             class="flex items-center gap-2 px-4 py-2 rounded-lg bg-[#0A66C2] text-white font-semibold shadow-md hover:border-lime-400 hover:shadow-[0_0_15px_rgba(132,204,22,0.3)] dark:shadow-[0_0_15px_rgba(132,204,22,0.3)] dark:hover:shadow-[0_0_25px_rgba(132,204,22,0.6)] transition-colors transition-shadow duration-300">
+            <LinkedInIcon class="w-5 h-5 shrink-0" />
+            {t.about.linkedinButton}
           </a>
         </div>
       </div>

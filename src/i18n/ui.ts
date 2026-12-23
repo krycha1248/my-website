@@ -27,8 +27,10 @@ interface LocalizedContent {
     text: string;
     emailButton: string;
     githubButton: string;
+    linkedinButton: string;
     email: string;
     githubUrl: string;
+    linkedinUrl: string;
   };
   technologies: {
     heading: string;
@@ -56,8 +58,10 @@ export const content: Record<Lang, LocalizedContent> = {
       text: "Cześć! Jestem Krystian, pasjonat technologii z zamiłowaniem do administracji systemów i automatyzacji infrastruktury IT. Moje główne obszary zainteresowań to administrowanie serwerami, sieciami i chmurami. Dążę do tego, by zostać inżynierem DevOps.",
       emailButton: "Email",
       githubButton: "GitHub",
+      linkedinButton: "LinkedIn",
       email: "krystian@wlodek.net",
       githubUrl: "https://github.com/krycha1248",
+      linkedinUrl: "https://www.linkedin.com/in/krywlo/",
     },
     technologies: {
       heading: "Technologie",
@@ -97,8 +101,10 @@ export const content: Record<Lang, LocalizedContent> = {
       text: "Hi! I'm Krystian, a technology enthusiast with a passion for system administration and IT infrastructure automation. My main areas of interest are managing servers, networks, and cloud environments. I'm aiming to become a DevOps engineer.",
       emailButton: "Email",
       githubButton: "GitHub",
+      linkedinButton: "LinkedIn",
       email: "krystian@wlodek.net",
       githubUrl: "https://github.com/krycha1248",
+      linkedinUrl: "https://www.linkedin.com/in/krywlo/",
     },
     technologies: {
       heading: "Technologies",
