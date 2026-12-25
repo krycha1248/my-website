@@ -52,7 +52,7 @@ export const content: Record<Lang, LocalizedContent> = {
     title: "Krystian Włodek",
     description: "Cześć! Jestem Krystian, pasjonat technologii z zamiłowaniem do administracji systemów i automatyzacji infrastruktury IT.",
     heroName: "Krystian Włodek",
-    typewriterMessages: ["sysadmin", "devops", "network engineer", "automation specialist"],
+    typewriterMessages: ["sysadmin", "devops", "automation specialist", "cloud engineer", "platform engineer"],
     about: {
       heading: "O mnie",
       text: "Cześć! Jestem Krystian, pasjonat technologii z zamiłowaniem do administracji systemów i automatyzacji infrastruktury IT. Moje główne obszary zainteresowań to administrowanie serwerami, sieciami i chmurami. Dążę do tego, by zostać inżynierem DevOps.",
@@ -95,7 +95,7 @@ export const content: Record<Lang, LocalizedContent> = {
     title: "Krystian Włodek",
     description: "Hi! I'm Krystian, a technology enthusiast with a passion for system administration and IT infrastructure automation.",
     heroName: "Krystian Włodek",
-    typewriterMessages: ["sysadmin", "devops", "network engineer", "automation specialist"],
+    typewriterMessages: ["sysadmin", "devops", "automation specialist", "cloud engineer", "platform engineer"],
     about: {
       heading: "About Me",
       text: "Hi! I'm Krystian, a technology enthusiast with a passion for system administration and IT infrastructure automation. My main areas of interest are managing servers, networks, and cloud environments. I'm aiming to become a DevOps engineer.",
